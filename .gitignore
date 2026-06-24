@@ -1,0 +1,29 @@
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Bundler / build artifacts
+# Gemfile.lock is intentionally not committed: this is a gem, so CI resolves
+# dependencies fresh against each supported Ruby version.
+/Gemfile.lock
+/.bundle/
+/vendor/bundle/
+/pkg/
+/*.gem
+
+# Test & tooling caches
+/coverage/
+/.rubocop-cache/
+
+# IDE / Editor
+.idea/
+.vscode/
+*.swp
+
+# OS
+.DS_Store
+
+# Claude Code local state (keep shared .claude/ config tracked)
+.claude/settings.local.json
+.claude/worktrees/
